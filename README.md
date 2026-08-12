@@ -12,12 +12,10 @@
 
 ## 🛠️ Основной стек
 
-- Python
-- SQL
-- BI-инструменты
-- Excel
-- Google Sheets
-- Git
+Python: Pandas, Matplotlib, Seaborn, SciPy, Numpy, Phik
+SQL: PostgreSQL
+BI: DataLens
+Дополнительно: Excel, Google Sheets, Git
 
 ## 📬 Контакты
 
