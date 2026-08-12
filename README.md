@@ -12,13 +12,13 @@
 
 ## 🛠️ Основной стек
 
-* Python: Pandas, Matplotlib, Seaborn, SciPy, Numpy, Phik
+* **Python:** Pandas, Matplotlib, Seaborn, SciPy, Numpy, Phik
 
-* SQL: PostgreSQL
+* **SQL:** PostgreSQL
 
-* BI: DataLens
+* **BI:** DataLens
 
-* Дополнительно: Excel, Google Sheets, Git
+* **Дополнительно:** Excel, Google Sheets, Git
 
 ## 📬 Контакты
 
