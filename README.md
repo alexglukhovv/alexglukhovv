@@ -19,5 +19,5 @@
 
 ## 📬 Контакты
 
-- Telegram: @alexglukhovv
-- Email: alex.glukhov100@gmail.com
+- **Telegram** — [@alexglukhovv](https://t.me/alexglukhovv)
+- **Email** — [alex.glukhov100@gmail.com](mailto:alex.glukhov100@gmail.com)
